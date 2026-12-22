@@ -1,0 +1,23 @@
+name: Đề xuất tính năng
+description: Bạn có ý tưởng giúp dự án tốt hơn?
+title: "[Đề xuất] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: van-de
+    attributes:
+      label: Vấn đề cần giải quyết
+      description: Bạn đang gặp khó khăn gì?
+    validations:
+      required: true
+  - type: textarea
+    id: giai-phap
+    attributes:
+      label: Giải pháp mong muốn
+    validations:
+      required: true
+  - type: textarea
+    id: them
+    attributes:
+      label: Thông tin thêm
+      description: Ảnh, ví dụ hoặc phương án khác.

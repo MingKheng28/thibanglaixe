@@ -1,0 +1,40 @@
+name: Báo lỗi
+description: Có phần nào hoạt động không đúng?
+title: "[Lỗi] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: mo-ta
+    attributes:
+      label: Mô tả lỗi
+      description: Điều gì đã xảy ra, và bạn mong đợi điều gì?
+    validations:
+      required: true
+  - type: textarea
+    id: tai-hien
+    attributes:
+      label: Các bước tái hiện
+      placeholder: |
+        1. Mở trang ...
+        2. Bấm vào ...
+        3. Thấy lỗi ...
+    validations:
+      required: true
+  - type: dropdown
+    id: khu-vuc
+    attributes:
+      label: Khu vực
+      options:
+        - Website học viên
+        - Trang quản trị
+        - API
+        - Cơ sở dữ liệu
+        - Tài liệu
+        - Chưa rõ
+    validations:
+      required: true
+  - type: textarea
+    id: them
+    attributes:
+      label: Thông tin thêm
+      description: Trình duyệt, ảnh chụp, thông báo lỗi. Nhớ che mật khẩu và khóa bí mật.

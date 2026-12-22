@@ -1,0 +1,13 @@
+# Chỉ ảnh hưởng cách GitHub thống kê ngôn ngữ và hiển thị diff.
+.verify/** linguist-generated
+VerifyBackendOutput/** linguist-generated
+**/bin/** linguist-generated
+**/obj/** linguist-generated
+**/TempObj/** linguist-generated
+**/TempBuildCheck/** linguist-generated
+**/artifacts/** linguist-generated
+webthibanglai/wwwroot/lib/** linguist-vendored
+webthibanglai/wwwroot/scss/** linguist-vendored
+webthibanglai/wwwroot/css/bootstrap.min.css linguist-vendored
+webthibanglai/wwwroot/*.html linguist-documentation
+webthibanglai/wwwroot/admin/*.html linguist-documentation
