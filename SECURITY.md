@@ -1,6 +1,6 @@
 # Chính sách bảo mật
 
-Bản mới nhất trên nhánh `main` là bản duy nhất được cập nhật bảo mật.
+Dự án đã ngừng phát triển và không còn nhận bản vá bảo mật. Mã nguồn chỉ dùng để tham khảo, không nên đưa vào môi trường thật khi chưa tự rà soát.
 
 ## Báo cáo lỗ hổng
 
@@ -10,7 +10,7 @@ Vui lòng **không mở issue công khai** cho lỗ hổng bảo mật. Hãy li�
 - Các bước tái hiện.
 - File hoặc endpoint liên quan, nếu biết.
 
-Xin chờ lỗi được khắc phục trước khi công bố chi tiết.
+Vì dự án không còn được duy trì, báo cáo có thể không được phản hồi.
 
 ## Khi tự triển khai
 

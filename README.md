@@ -8,13 +8,16 @@
 ![.NET 8 và 9](https://img.shields.io/badge/.NET-8%20%7C%209-512BD4?logo=dotnet&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-Database-0B2A4A)
 ![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
-[![Commit gần nhất](https://img.shields.io/github/last-commit/MingKheng28/thibanglaixe?label=C%E1%BA%ADp%20nh%E1%BA%ADt)](https://github.com/MingKheng28/thibanglaixe/commits/main)
+![Trạng thái: đã hoàn thành](https://img.shields.io/badge/Tr%E1%BA%A1ng%20th%C3%A1i-%C4%90%C3%A3%20ho%C3%A0n%20th%C3%A0nh-2E7D32)
 
 **Hệ thống ôn tập, thi thử lý thuyết và quản lý đào tạo lái xe máy hạng A1/A.**
 
-[Tính năng](#tính-năng) · [Giao diện](#giao-diện) · [Cài đặt](#cài-đặt) · [Tài liệu](#tài-liệu) · [Đóng góp](#đóng-góp)
+[Tính năng](#tính-năng) · [Giao diện](#giao-diện) · [Điểm kỹ thuật](#điểm-kỹ-thuật) · [Cài đặt](#cài-đặt) · [Nhóm thực hiện](#nhóm-thực-hiện)
 
 </div>
+
+> [!NOTE]
+> Dự án nhóm thực hiện năm 2026, hiện đã ngừng phát triển. Mã nguồn được giữ lại để tham khảo và giới thiệu kinh nghiệm làm việc.
 
 ## Giới thiệu
 
@@ -74,6 +77,15 @@ flowchart LR
 | API | ASP.NET Core Web API, Entity Framework Core 8, AutoMapper, FluentValidation, Swagger |
 | Bảo mật | JWT Bearer, mật khẩu băm bằng ASP.NET Core `PasswordHasher` |
 | Dữ liệu | SQL Server |
+
+## Điểm kỹ thuật
+
+- **Tách riêng website và API:** website MVC gọi REST API qua `HttpClient`, token được giữ trong session phía server.
+- **API chia tầng:** controller, service và repository tách biệt. Dữ liệu vào được kiểm tra bằng FluentValidation, phản hồi thành công và thất bại dùng chung một cấu trúc.
+- **Phiên thi có trạng thái:** đáp án lưu ngay bằng AJAX, thời gian còn lại do server tính, chấm điểm có xét câu điểm liệt.
+- **Tích hợp thanh toán:** tạo đơn ZaloPay và xác thực callback bằng chữ ký HMAC-SHA256.
+- **Đặt lại mật khẩu an toàn:** chỉ lưu mã băm của token và có thời hạn sử dụng.
+- **Sinh đề bằng SQL:** script tạo 10 đề thi thử đúng cơ cấu 25 câu từ ngân hàng 250 câu hỏi.
 
 ## Cài đặt
 
@@ -147,11 +159,9 @@ thibanglaixe/
 | [CHATBOT_GUIDE.md](webthibanglai/CHATBOT_GUIDE.md) | Tùy chỉnh chatbot |
 | [PROJECT_FIX_FLOW.md](PROJECT_FIX_FLOW.md) | Quy trình đọc mã nguồn và sửa lỗi |
 
-## Đóng góp
+## Nhóm thực hiện
 
-Mọi góp ý đều được chào đón. Xem [CONTRIBUTING.md](CONTRIBUTING.md) trước khi mở pull request. Nếu phát hiện lỗ hổng bảo mật, làm theo [SECURITY.md](SECURITY.md) thay vì mở issue công khai.
-
-Cảm ơn những người đã xây dựng dự án: [@ChiBaoDev](https://github.com/ChiBaoDev), [@MingKheng28](https://github.com/MingKheng28), [@PhucTai1234](https://github.com/PhucTai1234) và [@phucTai-24](https://github.com/phucTai-24).
+[@MingKheng28](https://github.com/MingKheng28) · [@ChiBaoDev](https://github.com/ChiBaoDev) · [@PhucTai1234](https://github.com/PhucTai1234) · [@phucTai-24](https://github.com/phucTai-24)
 
 ## Giấy phép
 
@@ -159,4 +169,4 @@ Mã nguồn phát hành theo [giấy phép MIT](LICENSE).
 
 Giao diện dựa trên mẫu [Drivin](https://htmlcodex.com/driving-school-website-template) của [HTML Codex](https://htmlcodex.com), có [giấy phép riêng](webthibanglai/wwwroot/LICENSE.txt) yêu cầu giữ ghi công tác giả.
 
-<div align="center"><br>Nếu dự án hữu ích, hãy tặng một ⭐ để ủng hộ nhóm nhé!</div>
+<div align="center"><br>Cảm ơn bạn đã ghé xem. Nếu thấy hữu ích, hãy tặng dự án một ⭐ nhé!</div>

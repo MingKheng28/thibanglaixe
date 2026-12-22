@@ -1,6 +1,9 @@
 # Hướng dẫn đóng góp
 
-Cảm ơn bạn đã quan tâm đến dự án. Báo lỗi, đề xuất tính năng, sửa tài liệu hay gửi mã nguồn đều có ích.
+> [!NOTE]
+> Dự án đã ngừng phát triển nên issue và pull request có thể không được phản hồi. Bạn vẫn có thể fork và phát triển tiếp theo giấy phép MIT.
+
+Tài liệu này ghi lại quy ước làm việc của dự án.
 
 ## Báo lỗi và đề xuất
 
